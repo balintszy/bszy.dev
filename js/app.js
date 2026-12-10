@@ -50,9 +50,28 @@
       agb_3_h: "// 3. Zahlung", agb_3: "Alle Preise in CHF. Remote-Leistungen: Zahlung vor Leistung via Stripe (Kreditkarte, Apple Pay, Google Pay, TWINT); mit Abschluss kommt der Vertrag zustande. Vor-Ort-Einsätze: Zahlung nach dem Einsatz per TWINT oder Rechnung (zahlbar innert 10 Tagen).",
       agb_4_h: "// 4. Rückerstattung", agb_4: "Pauschalpakete sind nach erbrachter Leistung nicht rückerstattbar. Beim Stundenpaket wird 1 Stunde im Voraus verrechnet; weiterer Aufwand wird vorab kommuniziert.",
       agb_5_h: "// 5. Haftung", agb_5: "Keine Garantie auf vollständige Problemlösung. Haftung begrenzt auf den bezahlten Betrag.",
-      agb_6_h: "// 6. Datenschutz", agb_6: "Personendaten (z. B. Name, Kontaktangaben, dein Anliegen) nutze ich nur, um deine Anfrage und den Auftrag abzuwickeln. Ich verkaufe keine Daten und setze weder Tracking noch Werbe-Cookies ein. Dafür arbeite ich mit diesen Dienstleistern: Cloudflare und GitHub (Betrieb der Website, dabei wird deine IP-Adresse technisch verarbeitet), Stripe (Zahlung), Apple iCloud (E-Mail) und WhatsApp (wenn du mich darüber kontaktierst). Einige davon verarbeiten Daten auch ausserhalb der Schweiz, z. B. in den USA. Auskunft, Berichtigung oder Löschung deiner Daten: hello@bszy.dev.",
+      agb_6_h: "// 6. Datenschutz", agb_6: "Für den Umgang mit Personendaten gilt die Datenschutzerklärung (Link «Datenschutz» unten auf der Seite).",
       agb_7_h: "// 7. Recht", agb_7: "Schweizer Recht. Gerichtsstand: Effingen AG.",
-      agb_stand: "Stand: Dezember 2026 · hello@bszy.dev"
+      agb_stand: "Stand: Dezember 2026 · hello@bszy.dev",
+      foot_ds: "Datenschutz",
+      theme_to_light: "Hellen Modus aktivieren",
+      theme_to_dark: "Dunklen Modus aktivieren",
+      ds_title: "Datenschutzerklärung",
+      ds_1_h: "// Verantwortlich",
+      ds_1: "Balint Szikszay, Einzelunternehmen, Dorfstrasse 451, 5078 Effingen. Kontakt: hello@bszy.dev",
+      ds_2_h: "// Besuch der Website",
+      ds_2: "Die Website wird über Cloudflare und GitHub Pages ausgeliefert. Dabei werden technisch nötige Daten wie IP-Adresse, Zeitpunkt und Browser kurz verarbeitet, um die Seite anzuzeigen und vor Angriffen zu schützen. Es gibt keine Cookies, kein Tracking und keine Analyse-Tools. Schriften und Bilder liegen auf dieser Website selbst. Ob du den hellen oder dunklen Modus gewählt hast, wird nur lokal in deinem Browser gespeichert und nicht übertragen.",
+      ds_3_h: "// Kontakt und Auftrag",
+      ds_3: "Wenn du mir per E-Mail (Apple iCloud) oder WhatsApp schreibst, nutze ich deine Angaben wie Name, Kontaktdaten und dein Anliegen nur, um deine Anfrage zu beantworten und den Auftrag abzuwickeln. Für Remote-Support verwende ich AnyDesk; eine Verbindung zu deinem Gerät gibt es nur mit deiner Zustimmung.",
+      ds_4_h: "// Zahlung",
+      ds_4: "Zahlungen laufen über Stripe. Deine Zahlungsdaten gibst du direkt bei Stripe ein, ich sehe sie nicht.",
+      ds_5_h: "// Weitergabe und Ausland",
+      ds_5: "Ich verkaufe keine Daten und gebe sie nur an die genannten Dienstleister weiter, soweit es für ihren Dienst nötig ist. Einige davon verarbeiten Daten auch ausserhalb der Schweiz, z. B. in der EU oder den USA.",
+      ds_6_h: "// Aufbewahrung",
+      ds_6: "Ich bewahre Daten nur so lange auf, wie es für den Auftrag nötig ist oder das Gesetz es verlangt, z. B. Buchhaltungsbelege während 10 Jahren.",
+      ds_7_h: "// Deine Rechte",
+      ds_7: "Du kannst jederzeit Auskunft über deine Daten verlangen sowie ihre Berichtigung oder Löschung: hello@bszy.dev",
+      ds_stand: "Stand: Dezember 2026 · hello@bszy.dev"
     },
     en: {
       skip: "Skip to content",
@@ -105,9 +124,28 @@
       agb_3_h: "// 3. Payment", agb_3: "All prices in CHF. Remote services: payment before service via Stripe (credit card, Apple Pay, Google Pay, TWINT); the contract is formed upon completed payment. On-site visits: payment after the visit via TWINT or invoice (due within 10 days).",
       agb_4_h: "// 4. Refunds", agb_4: "Flat-rate packages are non-refundable once the service has been provided. For the hourly package, one hour is billed in advance; any further time is communicated beforehand.",
       agb_5_h: "// 5. Liability", agb_5: "No guarantee of a complete fix. Liability is limited to the amount paid.",
-      agb_6_h: "// 6. Privacy", agb_6: "I use personal data (e.g. name, contact details, your request) only to handle your enquiry and the job. I don't sell data and use no tracking or advertising cookies. I work with these service providers: Cloudflare and GitHub (running the website; your IP address is processed for technical reasons), Stripe (payment), Apple iCloud (email) and WhatsApp (if you contact me there). Some of them also process data outside Switzerland, e.g. in the USA. To request access to, correction or deletion of your data: hello@bszy.dev.",
+      agb_6_h: "// 6. Privacy", agb_6: "The privacy policy applies to the handling of personal data (link “Privacy” at the bottom of the page).",
       agb_7_h: "// 7. Governing law", agb_7: "Swiss law. Place of jurisdiction: Effingen AG.",
-      agb_stand: "As of December 2026 · hello@bszy.dev"
+      agb_stand: "As of December 2026 · hello@bszy.dev",
+      foot_ds: "Privacy",
+      theme_to_light: "Switch to light mode",
+      theme_to_dark: "Switch to dark mode",
+      ds_title: "Privacy policy",
+      ds_1_h: "// Controller",
+      ds_1: "Balint Szikszay, sole proprietorship, Dorfstrasse 451, 5078 Effingen, Switzerland. Contact: hello@bszy.dev",
+      ds_2_h: "// Visiting this website",
+      ds_2: "The website is delivered via Cloudflare and GitHub Pages. Technically necessary data such as your IP address, time of access and browser are briefly processed to display the page and protect it from attacks. There are no cookies, no tracking and no analytics tools. Fonts and images are hosted on this website itself. Whether you chose light or dark mode is stored only locally in your browser and is never transmitted.",
+      ds_3_h: "// Contact and services",
+      ds_3: "If you contact me by email (Apple iCloud) or WhatsApp, I use your details such as name, contact information and your request only to answer you and carry out the job. For remote support I use AnyDesk; a connection to your device is only made with your consent.",
+      ds_4_h: "// Payment",
+      ds_4: "Payments are processed by Stripe. You enter your payment details directly with Stripe; I never see them.",
+      ds_5_h: "// Sharing and transfers abroad",
+      ds_5: "I do not sell data and share it only with the service providers named above, as far as their service requires. Some of them also process data outside Switzerland, e.g. in the EU or the USA.",
+      ds_6_h: "// Retention",
+      ds_6: "I keep data only as long as needed for the job or as required by law, e.g. accounting records for 10 years.",
+      ds_7_h: "// Your rights",
+      ds_7: "You can request access to your data, or its correction or deletion, at any time: hello@bszy.dev",
+      ds_stand: "As of December 2026 · hello@bszy.dev"
     }
   };
 
@@ -132,6 +170,7 @@
     });
     updateStatus();
     updateCta();
+    if (typeof updateThemeUi === "function" && themeMql !== undefined) updateThemeUi();
     try {
       var url = new URL(window.location);
       url.searchParams.set("lang", lang);
@@ -182,6 +221,28 @@
     dlg.querySelector("[data-close]").addEventListener("click", function () { dlg.close(); });
     dlg.addEventListener("click", function (e) { if (e.target === dlg) dlg.close(); });
   });
+
+  /* Hell-/Dunkelmodus: folgt dem System, bis der Knopf gedrückt wird; die Wahl bleibt nur lokal im Browser */
+  var themeMql = window.matchMedia ? window.matchMedia("(prefers-color-scheme: light)") : null;
+  function currentTheme() {
+    return document.documentElement.getAttribute("data-theme") || (themeMql && themeMql.matches ? "light" : "dark");
+  }
+  function updateThemeUi() {
+    var t = currentTheme();
+    var btn = document.getElementById("themeBtn");
+    if (btn) btn.setAttribute("aria-label", I18N[currentLang][t === "light" ? "theme_to_dark" : "theme_to_light"]);
+    if (document.documentElement.hasAttribute("data-theme")) {
+      document.querySelectorAll('meta[name="theme-color"]').forEach(function (m) { m.setAttribute("content", t === "light" ? "#F7F6F3" : "#0E0F12"); });
+    }
+  }
+  var themeBtn = document.getElementById("themeBtn");
+  if (themeBtn) themeBtn.addEventListener("click", function () {
+    var next = currentTheme() === "light" ? "dark" : "light";
+    document.documentElement.setAttribute("data-theme", next);
+    try { localStorage.setItem("bszy-theme", next); } catch (e) {}
+    updateThemeUi();
+  });
+  if (themeMql && themeMql.addEventListener) themeMql.addEventListener("change", updateThemeUi);
 
   var start = new URLSearchParams(window.location.search).get("lang") || "de";
   applyLang(start === "en" ? "en" : "de");

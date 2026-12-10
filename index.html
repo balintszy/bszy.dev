@@ -17,8 +17,9 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="bszy.dev Logo">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#0E0F12">
-<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0E0F12" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#F7F6F3" media="(prefers-color-scheme: light)">
+<meta name="color-scheme" content="dark light">
 <title>IT-Hilfe Effingen, Brugg &amp; Fricktal — bszy.dev</title>
 <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
 <link rel="icon" href="/icon-192.png" type="image/png" sizes="192x192">
@@ -32,6 +33,34 @@
     --kw: #FF7AB2; --ty: #7DD3FC; --str: #FCA86B; --cm: #7C8494; --ok: #6BD49A; --warn: #FEBC2E;
     --mono: "IBM Plex Mono", ui-monospace, Menlo, monospace;
     --sans: "IBM Plex Sans", -apple-system, sans-serif;
+    --header-bg: rgba(14,15,18,.85); --line-2: #3A404C; --hover: #242833;
+    color-scheme: dark;
+  }
+  /* Heller Modus: folgt dem System, ausser es wurde per Knopf gewählt */
+  @media (prefers-color-scheme: light) {
+    :root:not([data-theme="dark"]) {
+    --bg: #F7F6F3; --bg-2: #FFFFFF; --bg-3: #EFEEEA; --line: #DEDCD6;
+    --ink: #17181C; --ink-2: #45474D; --ink-3: #686B73;
+    --accent: #C8381F; --accent-2: #B8341C; --accent-btn: #D23F27;
+    --kw: #B0175A; --ty: #0369A1; --str: #A3480A; --cm: #6B7280; --ok: #157A3B; --warn: #946200;
+    --header-bg: rgba(247,246,243,.85); --line-2: #C9C6BE; --hover: #E4E2DC;
+    color-scheme: light;
+    }
+  }
+  :root[data-theme="light"] {
+    --bg: #F7F6F3; --bg-2: #FFFFFF; --bg-3: #EFEEEA; --line: #DEDCD6;
+    --ink: #17181C; --ink-2: #45474D; --ink-3: #686B73;
+    --accent: #C8381F; --accent-2: #B8341C; --accent-btn: #D23F27;
+    --kw: #B0175A; --ty: #0369A1; --str: #A3480A; --cm: #6B7280; --ok: #157A3B; --warn: #946200;
+    --header-bg: rgba(247,246,243,.85); --line-2: #C9C6BE; --hover: #E4E2DC;
+    color-scheme: light;
+  }
+  .logo-l { display: none; }
+  :root[data-theme="light"] .logo-d { display: none; }
+  :root[data-theme="light"] .logo-l { display: block; }
+  @media (prefers-color-scheme: light) {
+    :root:not([data-theme="dark"]) .logo-d { display: none; }
+    :root:not([data-theme="dark"]) .logo-l { display: block; }
   }
   * { box-sizing: border-box; margin: 0; padding: 0; }
   html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
@@ -42,7 +71,7 @@
   .skip { position: absolute; left: -9999px; top: 12px; z-index: 30; background: var(--accent-2); color: #000; padding: 8px 14px; font: 500 .8rem var(--mono); text-decoration: none; }
   .skip:focus { left: 12px; }
 
-  header { position: sticky; top: 0; z-index: 5; background: rgba(14,15,18,.85); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); }
+  header { position: sticky; top: 0; z-index: 5; background: var(--header-bg); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); }
   header .wrap { display: flex; align-items: center; gap: 14px; height: 60px; }
   .lights { display: flex; gap: 7px; }
   .lights i { width: 11px; height: 11px; border-radius: 50%; background: #FF5F57; }
@@ -57,6 +86,16 @@
   .langswitch button { font: 500 .72rem var(--mono); color: var(--ink-3); background: none; border: 0; padding: 5px 9px; cursor: pointer; transition: background .15s, color .15s; }
   .langswitch button:hover { color: var(--ink); }
   .langswitch button[aria-pressed="true"] { background: var(--ink); color: var(--bg); }
+  .themeswitch { display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; width: 30px; height: 26px; border: 1px solid var(--line); border-radius: 6px; background: none; color: var(--ink-3); cursor: pointer; transition: color .15s, border-color .15s; }
+  .themeswitch:hover { color: var(--ink); border-color: var(--ink-3); }
+  .themeswitch svg { width: 15px; height: 15px; }
+  .themeswitch .i-moon { display: none; }
+  :root[data-theme="light"] .themeswitch .i-sun { display: none; }
+  :root[data-theme="light"] .themeswitch .i-moon { display: block; }
+  @media (prefers-color-scheme: light) {
+    :root:not([data-theme="dark"]) .themeswitch .i-sun { display: none; }
+    :root:not([data-theme="dark"]) .themeswitch .i-moon { display: block; }
+  }
 
   .hero { padding: 72px 0 60px; }
   .path { font: .8rem var(--mono); color: var(--ink-3); }
@@ -70,7 +109,7 @@
   .btn { display: inline-flex; align-items: center; gap: 10px; font: 500 .88rem var(--mono); text-decoration: none; padding: 13px 18px; border-radius: 8px; background: var(--accent-btn); color: #fff; box-shadow: 0 0 0 1px rgba(255,255,255,.08) inset, 0 8px 24px -8px rgba(240,81,56,.6); transition: transform .15s, box-shadow .2s, background .2s; }
   .btn:hover { transform: translateY(-1px); background: #DC4429; box-shadow: 0 0 0 1px rgba(255,255,255,.12) inset, 0 12px 30px -8px rgba(240,81,56,.75); }
   .btn.ghost { background: var(--bg-3); color: var(--ink); box-shadow: 0 0 0 1px var(--line) inset; }
-  .btn.ghost:hover { background: #242833; }
+  .btn.ghost:hover { background: var(--hover); }
   .btn kbd { font: .72rem var(--mono); opacity: .75; border: 1px solid currentColor; border-radius: 4px; padding: 0 5px; }
 
   .term { margin-top: 36px; background: var(--bg-2); border: 1px solid var(--line); border-radius: 10px; font: .84rem/1.8 var(--mono); padding: 16px 18px; }
@@ -87,7 +126,7 @@
 
   .issues { list-style: none; margin-top: 24px; display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
   .issues li { background: var(--bg-2); border: 1px solid var(--line); border-radius: 8px; padding: 14px 16px; transition: border-color .2s; }
-  .issues li:hover { border-color: #3A404C; }
+  .issues li:hover { border-color: var(--line-2); }
   .issues .code { font: .72rem var(--mono); color: var(--warn); display: flex; gap: 6px; align-items: center; }
   .issues .code::before { content: "⚠"; }
   .issues li.q .code { color: var(--ty); } .issues li.q .code::before { content: "?"; font-weight: 600; }
@@ -116,7 +155,7 @@
   .plan { position: relative; cursor: pointer; display: block; }
   .plan input { position: absolute; opacity: 0; pointer-events: none; }
   .plan .body { height: 100%; display: flex; flex-direction: column; background: var(--bg-2); border: 1px solid var(--line); border-radius: 10px; padding: 18px; transition: border-color .2s, box-shadow .2s; }
-  .plan:hover .body { border-color: #3A404C; }
+  .plan:hover .body { border-color: var(--line-2); }
   .plan input:checked + .body { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent), 0 12px 32px -14px rgba(240,81,56,.6); }
   .plan input:focus-visible + .body { outline: 2px solid var(--accent-2); outline-offset: 3px; }
   .plan .nm { font: 500 .95rem var(--mono); display: flex; gap: 8px; align-items: center; padding-right: 64px; }
@@ -178,12 +217,16 @@
 <header>
   <div class="wrap">
     <div class="lights" aria-hidden="true"><i></i><i></i><i></i></div>
-    <a class="scheme" href="/" aria-label="bszy.dev"><img src="bszy_main.jpg" alt=""><b>bszy.dev</b><span class="meta-txt"> › Effingen AG</span></a>
+    <a class="scheme" href="/" aria-label="bszy.dev"><img class="logo-d" src="bszy_main.jpg" alt=""><img class="logo-l" src="bszy_main_light.jpg" alt=""><b>bszy.dev</b><span class="meta-txt"> › Effingen AG</span></a>
     <span class="status" id="status" role="status"><span id="statusText">Erreichbar</span></span>
     <div class="langswitch" role="group" aria-label="Sprache / Language">
       <button type="button" data-lang="de" aria-pressed="true">DE</button>
       <button type="button" data-lang="en" aria-pressed="false">EN</button>
     </div>
+    <button type="button" class="themeswitch" id="themeBtn" aria-label="Hellen Modus aktivieren">
+      <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg>
+    </button>
   </div>
 </header>
 
@@ -291,6 +334,7 @@
     <a href="https://app.bszy.dev">app.bszy.dev ↗</a>
     <span class="sp"></span>
     <button type="button" class="linklike" data-open="imp" data-i18n="foot_imp">Impressum</button>
+    <button type="button" class="linklike" data-open="ds" data-i18n="foot_ds">Datenschutz</button>
     <button type="button" class="linklike" data-open="agb" data-i18n="foot_agb">AGB</button>
   </div>
 </footer>
@@ -312,6 +356,21 @@
   </div>
 </dialog>
 
+<dialog id="ds" aria-labelledby="ds-title">
+  <div class="dlg-bar"><span>Datenschutz.swift</span><button type="button" class="close" data-close aria-label="Schliessen">×</button></div>
+  <div class="dlg-body">
+    <h2 id="ds-title" data-i18n="ds_title">Datenschutzerklärung</h2>
+    <h3 data-i18n="ds_1_h">// Verantwortlich</h3><p data-i18n="ds_1">Balint Szikszay, Einzelunternehmen, Dorfstrasse 451, 5078 Effingen. Kontakt: hello@bszy.dev</p>
+    <h3 data-i18n="ds_2_h">// Besuch der Website</h3><p data-i18n="ds_2">Die Website wird über Cloudflare und GitHub Pages ausgeliefert. Dabei werden technisch nötige Daten wie IP-Adresse, Zeitpunkt und Browser kurz verarbeitet, um die Seite anzuzeigen und vor Angriffen zu schützen. Es gibt keine Cookies, kein Tracking und keine Analyse-Tools. Schriften und Bilder liegen auf dieser Website selbst. Ob du den hellen oder dunklen Modus gewählt hast, wird nur lokal in deinem Browser gespeichert und nicht übertragen.</p>
+    <h3 data-i18n="ds_3_h">// Kontakt und Auftrag</h3><p data-i18n="ds_3">Wenn du mir per E-Mail (Apple iCloud) oder WhatsApp schreibst, nutze ich deine Angaben wie Name, Kontaktdaten und dein Anliegen nur, um deine Anfrage zu beantworten und den Auftrag abzuwickeln. Für Remote-Support verwende ich AnyDesk; eine Verbindung zu deinem Gerät gibt es nur mit deiner Zustimmung.</p>
+    <h3 data-i18n="ds_4_h">// Zahlung</h3><p data-i18n="ds_4">Zahlungen laufen über Stripe. Deine Zahlungsdaten gibst du direkt bei Stripe ein, ich sehe sie nicht.</p>
+    <h3 data-i18n="ds_5_h">// Weitergabe und Ausland</h3><p data-i18n="ds_5">Ich verkaufe keine Daten und gebe sie nur an die genannten Dienstleister weiter, soweit es für ihren Dienst nötig ist. Einige davon verarbeiten Daten auch ausserhalb der Schweiz, z. B. in der EU oder den USA.</p>
+    <h3 data-i18n="ds_6_h">// Aufbewahrung</h3><p data-i18n="ds_6">Ich bewahre Daten nur so lange auf, wie es für den Auftrag nötig ist oder das Gesetz es verlangt, z. B. Buchhaltungsbelege während 10 Jahren.</p>
+    <h3 data-i18n="ds_7_h">// Deine Rechte</h3><p data-i18n="ds_7">Du kannst jederzeit Auskunft über deine Daten verlangen sowie ihre Berichtigung oder Löschung: hello@bszy.dev</p>
+    <p class="stand" data-i18n="ds_stand">Stand: Dezember 2026 · hello@bszy.dev</p>
+  </div>
+</dialog>
+
 <dialog id="agb" aria-labelledby="agb-title">
   <div class="dlg-bar"><span>AGB.swift</span><button type="button" class="close" data-close aria-label="Schliessen">×</button></div>
   <div class="dlg-body">
@@ -321,7 +380,7 @@
     <h3 data-i18n="agb_3_h">// 3. Zahlung</h3><p data-i18n="agb_3">Alle Preise in CHF. Remote-Leistungen: Zahlung vor Leistung via Stripe (Kreditkarte, Apple Pay, Google Pay, TWINT); mit Abschluss kommt der Vertrag zustande. Vor-Ort-Einsätze: Zahlung nach dem Einsatz per TWINT oder Rechnung (zahlbar innert 10 Tagen).</p>
     <h3 data-i18n="agb_4_h">// 4. Rückerstattung</h3><p data-i18n="agb_4">Pauschalpakete sind nach erbrachter Leistung nicht rückerstattbar. Beim Stundenpaket wird 1 Stunde im Voraus verrechnet; weiterer Aufwand wird vorab kommuniziert.</p>
     <h3 data-i18n="agb_5_h">// 5. Haftung</h3><p data-i18n="agb_5">Keine Garantie auf vollständige Problemlösung. Haftung begrenzt auf den bezahlten Betrag.</p>
-    <h3 data-i18n="agb_6_h">// 6. Datenschutz</h3><p data-i18n="agb_6">Personendaten (z. B. Name, Kontaktangaben, dein Anliegen) nutze ich nur, um deine Anfrage und den Auftrag abzuwickeln. Ich verkaufe keine Daten und setze weder Tracking noch Werbe-Cookies ein. Dafür arbeite ich mit diesen Dienstleistern: Cloudflare und GitHub (Betrieb der Website, dabei wird deine IP-Adresse technisch verarbeitet), Stripe (Zahlung), Apple iCloud (E-Mail) und WhatsApp (wenn du mich darüber kontaktierst). Einige davon verarbeiten Daten auch ausserhalb der Schweiz, z. B. in den USA. Auskunft, Berichtigung oder Löschung deiner Daten: hello@bszy.dev.</p>
+    <h3 data-i18n="agb_6_h">// 6. Datenschutz</h3><p data-i18n="agb_6">Für den Umgang mit Personendaten gilt die Datenschutzerklärung (Link «Datenschutz» unten auf der Seite).</p>
     <h3 data-i18n="agb_7_h">// 7. Recht</h3><p data-i18n="agb_7">Schweizer Recht. Gerichtsstand: Effingen AG.</p>
     <p class="stand" data-i18n="agb_stand">Stand: Dezember 2026 · hello@bszy.dev</p>
   </div>
