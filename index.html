@@ -178,6 +178,7 @@
   footer a, .linklike { text-decoration: none; color: var(--ink-2); }
   footer a:hover, .linklike:hover { color: var(--ink); }
   .linklike { font: inherit; background: none; border: 0; cursor: pointer; padding: 0; }
+  .note .linklike { text-decoration: underline; text-underline-offset: 2px; }
   footer .sp { margin-left: auto; }
 
   dialog { max-width: 540px; width: calc(100% - 32px); max-height: calc(100dvh - 48px); margin: auto; background: var(--bg-2); color: var(--ink); border: 1px solid var(--line); border-radius: 10px; padding: 0; box-shadow: 0 30px 80px rgba(0,0,0,.6); }
@@ -322,7 +323,7 @@
 
     <div class="checkout rv">
       <a class="btn" id="ctaBtn" href="https://buy.stripe.com/3cI28rgN4grf8N2gsa1Fe03" target="_blank" rel="noopener">Remote-Support buchen — 79 CHF</a>
-      <p class="note"><span data-i18n="cta_note">Remote: Zahlung vor Leistung via Stripe. Vor Ort: TWINT oder Rechnung nach dem Einsatz. Keine Garantie auf vollständige Lösung — du bekommst immer zuerst eine ehrliche Einschätzung. Fragen vorab:</span> <a href="mailto:support@bszy.dev">support@bszy.dev</a></p>
+      <p class="note"><span data-i18n="cta_note">Remote: Zahlung vor Leistung via Stripe. Vor Ort: TWINT oder Rechnung nach dem Einsatz. Keine Garantie auf vollständige Lösung — du bekommst immer zuerst eine ehrliche Einschätzung. Fragen vorab:</span> <a href="mailto:support@bszy.dev">support@bszy.dev</a><br><span data-i18n="cta_agb">Mit der Buchung akzeptierst du die</span> <button type="button" class="linklike" data-open="agb" data-i18n="cta_agb_link">AGB</button>.</p>
       <ul class="trust"><li data-i18n="trust_1">SSL-verschlüsselt</li><li data-i18n="trust_2">TWINT &amp; Kreditkarte</li><li data-i18n="trust_3">Kein Abo</li></ul>
     </div>
   </section>
@@ -360,11 +361,11 @@
   <div class="dlg-bar"><span>Datenschutz.swift</span><button type="button" class="close" data-close aria-label="Schliessen">×</button></div>
   <div class="dlg-body">
     <h2 id="ds-title" data-i18n="ds_title">Datenschutzerklärung</h2>
-    <h3 data-i18n="ds_1_h">// Verantwortlich</h3><p data-i18n="ds_1">Balint Szikszay, Einzelunternehmen, Dorfstrasse 451, 5078 Effingen. Kontakt: hello@bszy.dev</p>
+    <h3 data-i18n="ds_1_h">// Verantwortlich</h3><p data-i18n="ds_1">Balint Szikszay, Einzelunternehmen, Dorfstrasse 451, 5078 Effingen, Schweiz. Kontakt: hello@bszy.dev. Es gilt das Schweizer Datenschutzgesetz (DSG).</p>
     <h3 data-i18n="ds_2_h">// Besuch der Website</h3><p data-i18n="ds_2">Die Website wird über Cloudflare und GitHub Pages ausgeliefert. Dabei werden technisch nötige Daten wie IP-Adresse, Zeitpunkt und Browser kurz verarbeitet, um die Seite anzuzeigen und vor Angriffen zu schützen. Es gibt keine Cookies, kein Tracking und keine Analyse-Tools. Schriften und Bilder liegen auf dieser Website selbst. Ob du den hellen oder dunklen Modus gewählt hast, wird nur lokal in deinem Browser gespeichert und nicht übertragen.</p>
     <h3 data-i18n="ds_3_h">// Kontakt und Auftrag</h3><p data-i18n="ds_3">Wenn du mir per E-Mail (Apple iCloud) oder WhatsApp schreibst, nutze ich deine Angaben wie Name, Kontaktdaten und dein Anliegen nur, um deine Anfrage zu beantworten und den Auftrag abzuwickeln. Für Remote-Support verwende ich AnyDesk; eine Verbindung zu deinem Gerät gibt es nur mit deiner Zustimmung.</p>
     <h3 data-i18n="ds_4_h">// Zahlung</h3><p data-i18n="ds_4">Zahlungen laufen über Stripe. Deine Zahlungsdaten gibst du direkt bei Stripe ein, ich sehe sie nicht.</p>
-    <h3 data-i18n="ds_5_h">// Weitergabe und Ausland</h3><p data-i18n="ds_5">Ich verkaufe keine Daten und gebe sie nur an die genannten Dienstleister weiter, soweit es für ihren Dienst nötig ist. Einige davon verarbeiten Daten auch ausserhalb der Schweiz, z. B. in der EU oder den USA.</p>
+    <h3 data-i18n="ds_5_h">// Weitergabe und Ausland</h3><p data-i18n="ds_5">Ich verkaufe keine Daten und gebe sie nur an die genannten Dienstleister weiter, soweit es für ihren Dienst nötig ist. Diese bearbeiten Daten teils im Ausland: AnyDesk in Deutschland; Apple iCloud, WhatsApp und Stripe in Irland; Cloudflare, GitHub, Stripe, Apple und WhatsApp auch in den USA. Deutschland und Irland haben gemäss Bundesrat einen angemessenen Datenschutz. Für die USA stützen sich die Anbieter auf das Swiss-U.S. Data Privacy Framework (z. B. Cloudflare, Stripe und WhatsApp) oder auf Standarddatenschutzklauseln.</p>
     <h3 data-i18n="ds_6_h">// Aufbewahrung</h3><p data-i18n="ds_6">Ich bewahre Daten nur so lange auf, wie es für den Auftrag nötig ist oder das Gesetz es verlangt, z. B. Buchhaltungsbelege während 10 Jahren.</p>
     <h3 data-i18n="ds_7_h">// Deine Rechte</h3><p data-i18n="ds_7">Du kannst jederzeit Auskunft über deine Daten verlangen sowie ihre Berichtigung oder Löschung: hello@bszy.dev</p>
     <p class="stand" data-i18n="ds_stand">Stand: Dezember 2026 · hello@bszy.dev</p>
@@ -379,9 +380,9 @@
     <h3 data-i18n="agb_2_h">// 2. Leistungen</h3><p data-i18n="agb_2">Persönliche IT-Support-Dienstleistungen: Schnellberatung remote (39 CHF, bis 15 Min.), Remote-Support (79 CHF, bis 30 Min.), Remote nach Aufwand (110 CHF/h) und Vor-Ort (130 CHF/h, mind. 1 Stunde, zzgl. Anfahrt). Zusätzlicher Aufwand wird pro angefangene 15 Min. abgerechnet.</p>
     <h3 data-i18n="agb_3_h">// 3. Zahlung</h3><p data-i18n="agb_3">Alle Preise in CHF. Remote-Leistungen: Zahlung vor Leistung via Stripe (Kreditkarte, Apple Pay, Google Pay, TWINT); mit Abschluss kommt der Vertrag zustande. Vor-Ort-Einsätze: Zahlung nach dem Einsatz per TWINT oder Rechnung (zahlbar innert 10 Tagen).</p>
     <h3 data-i18n="agb_4_h">// 4. Rückerstattung</h3><p data-i18n="agb_4">Pauschalpakete sind nach erbrachter Leistung nicht rückerstattbar. Beim Stundenpaket wird 1 Stunde im Voraus verrechnet; weiterer Aufwand wird vorab kommuniziert.</p>
-    <h3 data-i18n="agb_5_h">// 5. Haftung</h3><p data-i18n="agb_5">Keine Garantie auf vollständige Problemlösung. Haftung begrenzt auf den bezahlten Betrag.</p>
+    <h3 data-i18n="agb_5_h">// 5. Haftung</h3><p data-i18n="agb_5">Keine Garantie auf vollständige Problemlösung. Für leichte Fahrlässigkeit ist die Haftung auf den bezahlten Betrag begrenzt; die Haftung für Vorsatz, grobe Fahrlässigkeit und Personenschäden bleibt vorbehalten. Bitte sichere vor dem Einsatz deine wichtigen Daten – auf Wunsch helfe ich dir dabei.</p>
     <h3 data-i18n="agb_6_h">// 6. Datenschutz</h3><p data-i18n="agb_6">Für den Umgang mit Personendaten gilt die Datenschutzerklärung (Link «Datenschutz» unten auf der Seite).</p>
-    <h3 data-i18n="agb_7_h">// 7. Recht</h3><p data-i18n="agb_7">Schweizer Recht. Gerichtsstand: Effingen AG.</p>
+    <h3 data-i18n="agb_7_h">// 7. Recht</h3><p data-i18n="agb_7">Es gilt Schweizer Recht. Der Gerichtsstand richtet sich nach den gesetzlichen Bestimmungen.</p>
     <p class="stand" data-i18n="agb_stand">Stand: Dezember 2026 · hello@bszy.dev</p>
   </div>
 </dialog>
