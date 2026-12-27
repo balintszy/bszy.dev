@@ -248,6 +248,10 @@
   });
   if (themeMql && themeMql.addEventListener) themeMql.addEventListener("change", updateThemeUi);
 
+  /* Jahreszahl im Footer automatisch aktuell halten */
+  var yearEl = document.getElementById("year");
+  if (yearEl) yearEl.textContent = String(new Date().getFullYear());
+
   var start = new URLSearchParams(window.location.search).get("lang") || "de";
   applyLang(start === "en" ? "en" : "de");
   setInterval(updateStatus, 60000);
