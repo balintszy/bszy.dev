@@ -5,7 +5,7 @@
       hero_a: "Dein Computer streikt?",
       hero_b: "Ich helf dir — persönlich aus Effingen.",
       hero_sub: "IT-Support für Privatpersonen in Effingen, der Region Brugg und im Fricktal: Mac, PC, iPhone, WLAN und der ganze Alltagskram. Ist dein Problem lösbar, lösen wir es. Ist es das nicht, sag ich dir das offen — bevor Kosten entstehen.",
-      hero_wa: "Auf WhatsApp schreiben", hero_plans: "Pakete & Preise ↓",
+      hero_wa: "Per E-Mail schreiben", hero_plans: "Pakete & Preise ↓",
       h_week: "Mo–Fr", h_sat: "Sa",
       hero_badge: "Antwort am selben Tag · Termine abends & samstags",
       status_on: "Jetzt erreichbar", status_off: "Gerade offline",
@@ -52,7 +52,7 @@
       agb_5_h: "// 5. Haftung", agb_5: "Keine Garantie auf vollständige Problemlösung. Für leichte Fahrlässigkeit ist die Haftung auf den bezahlten Betrag begrenzt; die Haftung für Vorsatz, grobe Fahrlässigkeit und Personenschäden bleibt vorbehalten. Bitte sichere vor dem Einsatz deine wichtigen Daten – auf Wunsch helfe ich dir dabei.",
       agb_6_h: "// 6. Datenschutz", agb_6: "Für den Umgang mit Personendaten gilt die Datenschutzerklärung (Link «Datenschutz» unten auf der Seite).",
       agb_7_h: "// 7. Recht", agb_7: "Es gilt Schweizer Recht. Der Gerichtsstand richtet sich nach den gesetzlichen Bestimmungen.",
-      agb_stand: "Stand: Dezember 2026 · hello@bszy.dev",
+      agb_stand: "Stand: Januar 2027 · hello@bszy.dev",
       cta_agb: "Mit der Buchung akzeptierst du die",
       cta_agb_link: "AGB",
       foot_ds: "Datenschutz",
@@ -73,7 +73,7 @@
       ds_6: "Ich bewahre Daten nur so lange auf, wie es für den Auftrag nötig ist oder das Gesetz es verlangt, z. B. Buchhaltungsbelege während 10 Jahren.",
       ds_7_h: "// Deine Rechte",
       ds_7: "Du kannst jederzeit Auskunft über deine Daten verlangen sowie ihre Berichtigung oder Löschung: hello@bszy.dev",
-      ds_stand: "Stand: Dezember 2026 · hello@bszy.dev"
+      ds_stand: "Stand: Januar 2027 · hello@bszy.dev"
     },
     en: {
       skip: "Skip to content",
@@ -81,7 +81,7 @@
       hero_a: "Computer acting up?",
       hero_b: "I'll help — in person, from Effingen.",
       hero_sub: "IT support for private customers in Effingen, the Brugg region and the Fricktal: Mac, PC, iPhone, Wi-Fi and all the everyday stuff. If your problem is fixable, we'll fix it. If it isn't, I'll tell you straight — before any costs come up.",
-      hero_wa: "Message me on WhatsApp", hero_plans: "Packages & prices ↓",
+      hero_wa: "Send me an email", hero_plans: "Packages & prices ↓",
       h_week: "Mon–Fri", h_sat: "Sat",
       hero_badge: "Reply the same day · appointments evenings & Saturdays",
       status_on: "Available now", status_off: "Currently offline",
@@ -128,7 +128,7 @@
       agb_5_h: "// 5. Liability", agb_5: "No guarantee of a complete fix. For slight negligence, liability is limited to the amount paid; liability for intent, gross negligence and personal injury remains unaffected. Please back up your important data before the job – I'm happy to help you with that.",
       agb_6_h: "// 6. Privacy", agb_6: "The privacy policy applies to the handling of personal data (link “Privacy” at the bottom of the page).",
       agb_7_h: "// 7. Governing law", agb_7: "Swiss law applies. The place of jurisdiction is determined by the statutory provisions.",
-      agb_stand: "As of December 2026 · hello@bszy.dev",
+      agb_stand: "As of January 2027 · hello@bszy.dev",
       cta_agb: "By booking you accept the",
       cta_agb_link: "terms",
       foot_ds: "Privacy",
@@ -149,7 +149,7 @@
       ds_6: "I keep data only as long as needed for the job or as required by law, e.g. accounting records for 10 years.",
       ds_7_h: "// Your rights",
       ds_7: "You can request access to your data, or its correction or deletion, at any time: hello@bszy.dev",
-      ds_stand: "As of December 2026 · hello@bszy.dev"
+      ds_stand: "As of January 2027 · hello@bszy.dev"
     }
   };
 
