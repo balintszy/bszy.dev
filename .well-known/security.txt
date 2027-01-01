@@ -1,0 +1,5 @@
+# Sicherheitskontakt für bszy.dev (RFC 9116)
+Contact: mailto:hello@bszy.dev
+Expires: 2027-12-31T23:00:00.000Z
+Preferred-Languages: de, en
+Canonical: https://bszy.dev/.well-known/security.txt
